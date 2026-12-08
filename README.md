@@ -75,7 +75,7 @@
   <p>You can read the document directly below or download it for your convenience.</p>
 
   <iframe 
-    src="https://drive.google.com/file/d/1B39FKvBS8e7bQ00oNvPZgwZAjUq1DZ7W/preview"
+    src="https://drive.google.com/file/d/17KVkz8If13YaK3BGqLsu0tMJV_FrRoHJ/view?usp=drivesdk/preview"
     allow="autoplay">
   </iframe>
 
